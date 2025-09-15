@@ -1,0 +1,101 @@
+1. Multidimensional Array adalah array yang memiliki lebih dari satu dimensi. 
+    Array dapat menyimpan array lain di dalam nya, seperti list di dalam list.
+    Contoh umum adalah seperti array 2 dimensi, yang berbentuk tabel, baris & kolom. 
+    Ada juga array 3 dimensi yang terbentuk seperti tabel-tabel yang ditumpuk.
+
+    Contoh dari array 2 dimensi:
+
+    public class ContohArray2D {
+    public static void main(String[] args) {
+        int[][] matriks = {
+            {1, 2, 3},
+            {4, 5, 6},
+            {7, 8, 9}
+        };
+
+2. 13 method string pada java:
+
+ket: // -> outputnya
+
+1. length(): Untuk menghitung berapa panjang index pada sebuah string.
+contoh:
+"Hello".length(); // 5
+
+2. charAt(int index): Memilih sebuah karakter pada string dalam index tertentu.
+contoh:
+"Hello".charAt(3); // 'l'
+
+3. substring(int beginIndex, int endIndex): Mengambil potongan string.
+    contoh:
+    "Hello".substring(1, 4); // "ell"
+
+4. contains(CharSequence s): Memeriksa jika di sebuah string mempuyai teks atau
+    Kata tertentu.
+    contoh:
+    "Hello World".contains("World"); // true
+
+
+5. equals(Object another): Membandingkan isi string dengan string lain.
+    contoh:
+    "abc".equals("abc"); // true
+    "abc".equals("bcd"); // false
+    "abc".equals("abcdfg"); // false
+    begitu juga sebaliknya
+
+6. equalsIgnoreCase(String another): Membandingkan string tanpa memperhatikan 
+    huruf besar atau kecilnya.
+    contoh: 
+    "JaVa".equalsIgnoreCase("java"); // true
+
+
+7. toUpperCase(): Method ini akan mengubah semua huruf kecil menjadi besar.
+    contoh:
+    "hello world".toUpperCase(); // "HELLO WORLD"
+
+
+8. toLowerCase(): Mengubah semua huruf jadi huruf kecil atau lower case.
+    contoh:
+    "HELLO WORLD".toLowerCase(); // "hello world"
+
+
+9. trim(): Menghapus character spasi di awal dan akhir string.
+    contoh:
+    "  hello  ".trim(); // "hello"
+
+
+10. replace(char old, char new): Mengganti karakter tertentu dengan karakter lain
+    yang ditentukan.
+    contoh:
+    "banana".replace('a', 'o'); // "bonono"
+    "akar dua pangkat tiga".replace('a', 'o'); // "okor duo pongkot tigo"
+
+
+11. replaceAll(String regex, String replacement): Mengganti teks berdasarkan
+    pola regex. Pola regex seperti pada penulisan tanggal.
+    contoh:
+    "2025-09-10".replaceAll("-", "/"); // "2025/09/10"
+
+
+12. split(String regex): Memecah string menjadi array berdasarkan pemisah.
+    contoh:
+    "a,b,c".split(","); // ["a", "b", "c"]
+
+
+13. indexOf(String s): Mengembalikan posisi index pertama dari kemunculan 
+    substring yang ditentukan.
+    contoh:
+    "programming".indexOf("gram"); // 3
+    "programming".indexOf("ming"); // 7
+
+
+
+
+3. Keuntungan
+
+1. Keamanan data atau Security:
+Karena nilai string tidak bisa berubah, data sensitif seperti password, URL, lebih aman
+dari perubahan yang dilakukan secara tidak sengaja.
+
+2. Performa yang lebih efisien:
+String yang immutable bisa disimpan di string pool. Jika ada string dengan nilai yang
+sama, program java nya akan menggunakan objek yang sama sehingga memori akan lebih hemat.
